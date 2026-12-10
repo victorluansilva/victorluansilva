@@ -33,21 +33,6 @@ I'm an **IT and Robotic Teacher** at [EI Maria de Lourdes](https://www.saogoncal
 
 ---
 
-## 📬 Contact
-[![LinkedIn](https://img.shields.io/badge/-Victor%20Silva-black?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/victor-luan-silva/)](https://www.linkedin.com/in/victor-luan-silva/)  
-[![Gmail](https://img.shields.io/badge/Gmail-black?style=flat-square&logo=gmail&logoColor=white&link=mailto:victorluansilva@gmail.com)](mailto:victorluansilva@gmail.com)  
-
----
-
-## 📊 Stats
-<div align="center">
-  <a href="https://github.com/victorluansilva" target="_blank">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=victorluansilva&show_icons=true&theme=transparent&include_all_commits=true&count_private=true"/>
-  </a>
-</div>
-
----
-
 ## 🐍 Contributions
 ![Snake animation](https://github.com/victorluansilva/victorluansilva/blob/output/github-contribution-grid-snake.svg)
 
