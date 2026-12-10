@@ -3,9 +3,9 @@
 [![GitHub Victor](https://img.shields.io/github/followers/victorluansilva?label=follows&style=social)](https://github.com/victorluansilva)
 
 ## 👨‍🏫 About Me
-I'm an **IT Teacher** at [SENAI](https://www.fiemg.com.br/senai/unidades/senai-sao-goncalo-do-rio-abaixo-cfp-jose-fernando-coura/) and [EI Maria de Lourdes](https://www.saogoncalo.mg.gov.br/noticias/educacao_integral_de_sao_goncalo_e_referencia_para_cidades_vizinhas-25311/estrutura/5). In addition to teaching, I'm passionate about software development, sustainable robotics, and technological innovation.
+I'm an **IT and Robotic Teacher** at [EI Maria de Lourdes](https://www.saogoncalo.mg.gov.br/noticias/educacao_integral_de_sao_goncalo_e_referencia_para_cidades_vizinhas-25311/estrutura/5). In addition to teaching, I'm passionate about software development, sustainable robotics, and technological innovation.
 
-📍 Currently living in **São Gonçalo do Rio Abaixo - MG, Brazil**.
+📍 Currently living in **Minas Gerai, Brazil**.
 
 ---
 
